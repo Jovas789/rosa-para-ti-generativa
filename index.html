@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08040b">
+  <meta name="description" content="Una rosa dibujada con código, letras y luz. Hay cosas que también se pueden programar con el corazón.">
+  <title>Una rosa para ti hoy que es tu cumpleños</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: #08040b; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: clamp(12px, 3vw, 32px);
+      color: #ffe0ea;
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(ellipse at 50% 42%, #290a1b 0%, #110611 42%, #08040b 76%);
+    }
+    main { width: min(100%, 1000px); text-align: center; }
+    h1 {
+      margin: 0 0 0.35em;
+      font-size: clamp(1.6rem, 5vw, 2.8rem);
+      font-weight: normal;
+      letter-spacing: 0.04em;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 0 65px #a1216533;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Una rosa para ti hoy que es tu cumpleaños</h1>
+    <canvas id="rosa" width="1000" height="800" role="img"
+            aria-label="Rosa luminosa dibujada con letras y símbolos. Hay cosas que también se pueden programar con el corazón.">
+      Tu navegador necesita Canvas para dibujar la rosa.
+    </canvas>
+  </main>
+  <script src="rosa-web.js"></script>
+</body>
+</html>
